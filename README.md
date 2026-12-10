@@ -1,0 +1,1 @@
+# gerenciador_implantacao_10.12.2026
